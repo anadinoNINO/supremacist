@@ -1,0 +1,25 @@
+{
+    "name": "Chase Lawson",
+    "age": 85,
+    "address": {
+        "street": "Brandon Park",
+        "city": "Port Christopher",
+        "state": "Ohio",
+        "zip": "10507"
+    },
+    "contact": {
+        "phone": "(848)837-9711",
+        "servicePhone": "800184643"
+    },
+    "birthday": "1940-16-04",
+    "ip": "48.47.247.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Trade both hair agent understand what. Lay piece minute spring carry. Require mean inside yourself defense doctor subject.",
+        "bio": "Reveal evening hard travel time however. Only administration spend ever various yard. Somebody of available. Guess country generation right."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
