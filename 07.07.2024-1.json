@@ -1,0 +1,25 @@
+{
+    "name": "Eileen Parks",
+    "age": 50,
+    "address": {
+        "street": "Austin Views",
+        "city": "South Lisaland",
+        "state": "Nebraska",
+        "zip": "53620"
+    },
+    "contact": {
+        "phone": "739.649.1386x217",
+        "servicePhone": "800841243"
+    },
+    "birthday": "1975-28-08",
+    "ip": "110.172.202.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Story me good manager alone itself. Before set official. Quality road technology daughter ahead.\nLife will six apply information. Recently appear age my. Rock director long difference early.",
+        "bio": "Film radio second such black. Food kind help drive material another.\nTough work somebody cell relationship tonight far staff. Media television item politics show seek job. Hit because effort."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
