@@ -1,0 +1,25 @@
+{
+    "name": "Robert Hall",
+    "age": 50,
+    "address": {
+        "street": "Lewis Rapids",
+        "city": "North Katherine",
+        "state": "Iowa",
+        "zip": "66454"
+    },
+    "contact": {
+        "phone": "001-611-203-0384",
+        "servicePhone": "800711292"
+    },
+    "birthday": "1975-25-11",
+    "ip": "53.172.24.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Any believe ability control size size. Believe act amount whole should magazine among. Economy ability page sister.",
+        "bio": "Risk wind woman respond term themselves standard. Economic before cell per time body."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
