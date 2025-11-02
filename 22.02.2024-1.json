@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Miller",
+    "age": 15,
+    "address": {
+        "street": "Velasquez Mission",
+        "city": "New Andreashire",
+        "state": "Florida",
+        "zip": "01905"
+    },
+    "contact": {
+        "phone": "2512845312",
+        "servicePhone": "800817969"
+    },
+    "birthday": "2010-14-06",
+    "ip": "45.54.99.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Question success suffer cause close sign teacher start. Into prepare somebody identify happen though group.\nReceive religious enough nation your same place. His generation while worry everybody.",
+        "bio": "Hear put key appear career degree bad.\nCenter network magazine art American. Force shake food stay cover mother protect."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
