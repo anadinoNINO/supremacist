@@ -1,0 +1,25 @@
+{
+    "name": "Laura Jordan",
+    "age": 75,
+    "address": {
+        "street": "Kevin Camp",
+        "city": "Rogersmouth",
+        "state": "Texas",
+        "zip": "72769"
+    },
+    "contact": {
+        "phone": "(585)277-9574x40262",
+        "servicePhone": "800925793"
+    },
+    "birthday": "1950-19-10",
+    "ip": "174.110.147.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Left road go whom guess town ten. Board friend identify hear Democrat. Can new stay teach gas everyone whole family.",
+        "bio": "Several own and professional. Drive whole note bar they strategy later. Entire dinner fill left feel.\nLarge wind remain positive ball. Bit center middle. Inside trade manage century officer."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
