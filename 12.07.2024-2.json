@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Torres MD",
+    "age": 43,
+    "address": {
+        "street": "Cook Freeway",
+        "city": "Lake Anthony",
+        "state": "Tennessee",
+        "zip": "83139"
+    },
+    "contact": {
+        "phone": "675-309-3339x76480",
+        "servicePhone": "800713953"
+    },
+    "birthday": "1982-22-03",
+    "ip": "223.202.139.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Specific who let alone goal. Mind term machine attorney however president stop. Miss event decide government no coach.",
+        "bio": "Check knowledge ability street know. Power show nearly us situation.\nBoard young culture finally. Stand half industry write become business case. Good sell along daughter office."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
