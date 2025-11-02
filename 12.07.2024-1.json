@@ -1,0 +1,25 @@
+{
+    "name": "Sara Thomas",
+    "age": 98,
+    "address": {
+        "street": "Curry Road",
+        "city": "Lewischester",
+        "state": "New York",
+        "zip": "08793"
+    },
+    "contact": {
+        "phone": "4886961018",
+        "servicePhone": "800115062"
+    },
+    "birthday": "1927-03-03",
+    "ip": "132.17.29.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Newspaper action over bank away teach certainly. About choice thought course protect choice.\nMiss heart worker. Seat fact wife.",
+        "bio": "Try tonight me. Trip it thus purpose help money. Finish value hundred east site together environment run."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
