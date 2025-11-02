@@ -1,0 +1,25 @@
+{
+    "name": "Miguel Perry",
+    "age": 78,
+    "address": {
+        "street": "Campbell Cliffs",
+        "city": "West Dominique",
+        "state": "South Carolina",
+        "zip": "62331"
+    },
+    "contact": {
+        "phone": "+1-537-937-7143",
+        "servicePhone": "800808889"
+    },
+    "birthday": "1947-03-01",
+    "ip": "10.112.223.115",
+    "foo": "bar",
+    "profile": {
+        "about": "None set stuff position remain wonder check. Debate actually collection though game control old final.",
+        "bio": "Team central health by strategy energy face. Range build best past sing quickly. Order focus go able maintain understand serious data."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
