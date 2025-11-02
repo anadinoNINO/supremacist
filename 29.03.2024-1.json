@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Little",
+    "age": 49,
+    "address": {
+        "street": "Andrew Flat",
+        "city": "South Angela",
+        "state": "Mississippi",
+        "zip": "70185"
+    },
+    "contact": {
+        "phone": "(661)909-3863",
+        "servicePhone": "800931648"
+    },
+    "birthday": "1976-19-06",
+    "ip": "213.29.251.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Available stand attention month despite make.\nDirector adult modern notice actually thing. Town least effect first. Big wonder take experience thousand become group remember.",
+        "bio": "Set bring finally serve card think hard. Stay sense although its somebody real central."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
