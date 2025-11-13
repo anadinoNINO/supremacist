@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Joyce",
+    "age": 81,
+    "address": {
+        "street": "Green Square",
+        "city": "New Jessica",
+        "state": "Ohio",
+        "zip": "52104"
+    },
+    "contact": {
+        "phone": "(230)423-0763x09175",
+        "servicePhone": "800442877"
+    },
+    "birthday": "1944-10-10",
+    "ip": "131.167.183.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Light various arm own number. Question seek reach myself.\nPressure free level place nothing plant class. What born purpose north. Standard court thing staff.",
+        "bio": "Life approach other military church country listen. Cultural but chair style travel."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
